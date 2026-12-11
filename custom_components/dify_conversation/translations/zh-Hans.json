@@ -26,7 +26,7 @@
       "invalid_auth": "Dify API Key 无效。",
       "unsupported_app_mode": "不支持的 Dify 应用类型，仅支持聊天助手、Agent 和 Chatflow 应用（/v1/chat-messages）。",
       "invalid_json": "自定义 inputs 的 JSON 语法不正确。",
-      "invalid_json_object": "自定义 inputs 必须是一个 JSON 对象（例如 {\"key\": \"value\"}）。",
+      "invalid_json_object": "自定义 inputs 必须是一个 JSON 对象，不能是数组或基本类型。",
       "unknown": "发生未知错误。"
     }
   },
@@ -54,7 +54,7 @@
       "invalid_auth": "Dify API Key 无效。",
       "unsupported_app_mode": "不支持的 Dify 应用类型，仅支持聊天助手、Agent 和 Chatflow 应用（/v1/chat-messages）。",
       "invalid_json": "自定义 inputs 的 JSON 语法不正确。",
-      "invalid_json_object": "自定义 inputs 必须是一个 JSON 对象（例如 {\"key\": \"value\"}）。",
+      "invalid_json_object": "自定义 inputs 必须是一个 JSON 对象，不能是数组或基本类型。",
       "unknown": "发生未知错误。"
     }
   },

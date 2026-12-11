@@ -26,7 +26,7 @@
       "invalid_auth": "Dify API キーが無効です。",
       "unsupported_app_mode": "未対応の Dify アプリ種別です。チャット、Agent、Chatflow アプリ（/v1/chat-messages）のみ対応しています。",
       "invalid_json": "カスタム inputs の JSON 構文が正しくありません。",
-      "invalid_json_object": "カスタム inputs は JSON オブジェクトである必要があります（例: {\"key\": \"value\"}）。",
+      "invalid_json_object": "カスタム inputs は配列やプリミティブ値ではなく JSON オブジェクトである必要があります。",
       "unknown": "予期しないエラーが発生しました。"
     }
   },
@@ -54,7 +54,7 @@
       "invalid_auth": "Dify API キーが無効です。",
       "unsupported_app_mode": "未対応の Dify アプリ種別です。チャット、Agent、Chatflow アプリ（/v1/chat-messages）のみ対応しています。",
       "invalid_json": "カスタム inputs の JSON 構文が正しくありません。",
-      "invalid_json_object": "カスタム inputs は JSON オブジェクトである必要があります（例: {\"key\": \"value\"}）。",
+      "invalid_json_object": "カスタム inputs は配列やプリミティブ値ではなく JSON オブジェクトである必要があります。",
       "unknown": "予期しないエラーが発生しました。"
     }
   },

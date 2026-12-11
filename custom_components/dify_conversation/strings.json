@@ -26,7 +26,7 @@
       "invalid_auth": "Invalid Dify API key.",
       "unsupported_app_mode": "Unsupported Dify app type. Only Chat, Agent, and Chatflow apps (/v1/chat-messages) are supported.",
       "invalid_json": "Invalid JSON syntax in custom inputs.",
-      "invalid_json_object": "Custom inputs must be a JSON object (e.g. {\"key\": \"value\"}).",
+      "invalid_json_object": "Custom inputs must be a JSON object, not an array or primitive.",
       "unknown": "Unexpected error occurred."
     }
   },
@@ -54,7 +54,7 @@
       "invalid_auth": "Invalid Dify API key.",
       "unsupported_app_mode": "Unsupported Dify app type. Only Chat, Agent, and Chatflow apps (/v1/chat-messages) are supported.",
       "invalid_json": "Invalid JSON syntax in custom inputs.",
-      "invalid_json_object": "Custom inputs must be a JSON object (e.g. {\"key\": \"value\"}).",
+      "invalid_json_object": "Custom inputs must be a JSON object, not an array or primitive.",
       "unknown": "Unexpected error occurred."
     }
   },
