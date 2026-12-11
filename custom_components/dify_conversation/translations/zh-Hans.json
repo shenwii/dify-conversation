@@ -11,7 +11,7 @@
           "verify_ssl": "验证 SSL 证书",
           "timeout": "请求超时时间",
           "response_mode": "响应模式",
-          "clean_response": "清理 <think> 标签与 Markdown（优化语音播报）",
+          "clean_response": "清理思考过程（think）标签与 Markdown（优化语音播报）",
           "custom_inputs": "自定义 Dify inputs（JSON）"
         },
         "data_description": {
@@ -40,7 +40,7 @@
           "verify_ssl": "验证 SSL 证书",
           "timeout": "请求超时时间",
           "response_mode": "响应模式",
-          "clean_response": "清理 <think> 标签与 Markdown（优化语音播报）",
+          "clean_response": "清理思考过程（think）标签与 Markdown（优化语音播报）",
           "custom_inputs": "自定义 Dify inputs（JSON）"
         },
         "data_description": {

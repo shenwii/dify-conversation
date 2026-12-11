@@ -11,7 +11,7 @@
           "verify_ssl": "Verify SSL certificate",
           "timeout": "Request timeout",
           "response_mode": "Response mode",
-          "clean_response": "Clean <think> tags and Markdown for speech",
+          "clean_response": "Clean reasoning (think) tags and Markdown for speech",
           "custom_inputs": "Custom Dify inputs (JSON)"
         },
         "data_description": {
@@ -40,7 +40,7 @@
           "verify_ssl": "Verify SSL certificate",
           "timeout": "Request timeout",
           "response_mode": "Response mode",
-          "clean_response": "Clean <think> tags and Markdown for speech",
+          "clean_response": "Clean reasoning (think) tags and Markdown for speech",
           "custom_inputs": "Custom Dify inputs (JSON)"
         },
         "data_description": {
