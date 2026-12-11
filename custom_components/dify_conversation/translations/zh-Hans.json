@@ -16,7 +16,7 @@
         },
         "data_description": {
           "name": "留空将自动使用 Dify 应用名称。",
-          "base_url": "Dify API 基础地址，例如 https://api.dify.ai/v1",
+          "base_url": "Dify API 基础地址，需包含 /v1 后缀（默认为 Dify Cloud 地址）。",
           "custom_inputs": "传递给 Dify inputs 的 JSON 对象。支持模板变量：$user_id、$user_name、$ha_user_uuid、$device_id、$device_name、$area_id、$area_name、$satellite_id、$language、$conversation_id、$query。"
         }
       }
@@ -44,7 +44,7 @@
           "custom_inputs": "自定义 Dify inputs（JSON）"
         },
         "data_description": {
-          "base_url": "Dify API 基础地址，例如 https://api.dify.ai/v1",
+          "base_url": "Dify API 基础地址，需包含 /v1 后缀（默认为 Dify Cloud 地址）。",
           "custom_inputs": "传递给 Dify inputs 的 JSON 对象。支持模板变量：$user_id、$user_name、$ha_user_uuid、$device_id、$device_name、$area_id、$area_name、$satellite_id、$language、$conversation_id、$query。"
         }
       }

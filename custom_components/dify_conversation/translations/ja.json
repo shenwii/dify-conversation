@@ -16,7 +16,7 @@
         },
         "data_description": {
           "name": "空欄の場合は Dify アプリ名が自動的に使用されます。",
-          "base_url": "Dify API のベース URL（例: https://api.dify.ai/v1）",
+          "base_url": "Dify API のベース URL（/v1 で終わる形式、デフォルトは Dify Cloud）。",
           "custom_inputs": "Dify の inputs に渡す JSON オブジェクト。テンプレート変数: $user_id, $user_name, $ha_user_uuid, $device_id, $device_name, $area_id, $area_name, $satellite_id, $language, $conversation_id, $query"
         }
       }
@@ -44,7 +44,7 @@
           "custom_inputs": "カスタム Dify inputs（JSON）"
         },
         "data_description": {
-          "base_url": "Dify API のベース URL（例: https://api.dify.ai/v1）",
+          "base_url": "Dify API のベース URL（/v1 で終わる形式、デフォルトは Dify Cloud）。",
           "custom_inputs": "Dify の inputs に渡す JSON オブジェクト。テンプレート変数: $user_id, $user_name, $ha_user_uuid, $device_id, $device_name, $area_id, $area_name, $satellite_id, $language, $conversation_id, $query"
         }
       }

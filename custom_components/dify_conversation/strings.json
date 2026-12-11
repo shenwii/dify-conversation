@@ -16,7 +16,7 @@
         },
         "data_description": {
           "name": "Leave blank to use the Dify app name automatically.",
-          "base_url": "Dify API base URL, e.g. https://api.dify.ai/v1",
+          "base_url": "Dify API base URL ending with /v1 (defaults to Dify Cloud).",
           "custom_inputs": "JSON object passed to Dify 'inputs'. Supports $user_id, $user_name, $ha_user_uuid, $device_id, $device_name, $area_id, $area_name, $satellite_id, $language, $conversation_id, and $query."
         }
       }
@@ -44,7 +44,7 @@
           "custom_inputs": "Custom Dify inputs (JSON)"
         },
         "data_description": {
-          "base_url": "Dify API base URL, e.g. https://api.dify.ai/v1",
+          "base_url": "Dify API base URL ending with /v1 (defaults to Dify Cloud).",
           "custom_inputs": "JSON object passed to Dify 'inputs'. Supports $user_id, $user_name, $ha_user_uuid, $device_id, $device_name, $area_id, $area_name, $satellite_id, $language, $conversation_id, and $query."
         }
       }
